@@ -1,5 +1,3 @@
-(En proceso)
-
 Antes que nada hay que limpiar el equipo. Para ello:
 * Desinstalamos Xampp
 * Desinstalamos MariaDB
@@ -22,4 +20,8 @@ Ahora comenzaremos con la instalación de Wordpress:
 
 3º Arrancamos el panel de control de XAMPP y ejecutamos el servidor Apache y el servidor MySQL
 
-4º Abrimos el navegador y vamos a la dirección [127.0.0.1](127.0.0.1) Si todo va bien, deberíamos ver la página de bienvenida de Wordpress
+4º Abrimos el navegador y vamos a la dirección [127.0.0.1](127.0.0.1) Si todo va bien, deberíamos ver la página de bienvenida de Wordpress.
+
+En la página de bienvenida de Wordpress introduciremos los datos del usuario que creamos previamente, la base de datos, nombre del sitio, etc.
+
+Por motivos de seguridad, no se publicará en la Wiki esos detalles ya que es visible para todos.

@@ -6,5 +6,5 @@ Bienvenidos a la Wiki. Aquí pondremos la documentación interna del proyecto. R
 
 Páginas:
 
-[Formulario de registro](https://github.com/Practicaweb/PracticaWeb/wiki/Formulario-de-registro)
-[Instalación de Wordpress](https://github.com/Practicaweb/PracticaWeb/wiki/Instalaci%C3%B3n-de-Wordpress)
+* [Formulario de registro](https://github.com/Practicaweb/PracticaWeb/wiki/Formulario-de-registro)
+* [Instalación de Wordpress](https://github.com/Practicaweb/PracticaWeb/wiki/Instalaci%C3%B3n-de-Wordpress)

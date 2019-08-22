@@ -1,1 +1,10 @@
-Welcome to the PracticaWeb wiki!
+Bienvenidos a la Wiki. Aquí pondremos la documentación interna del proyecto. Recordad que debemos:
+
+1. Crear una página nueva por cada sección.
+2. Actualizar la wiki por cada actualización del código de esa sección.
+3. Poner en el Home (esta página) enlaces a las demás páginas.
+
+Páginas:
+
+[Formulario de registro](https://github.com/Practicaweb/PracticaWeb/wiki/Formulario-de-registro)
+[Instalación de Wordpress](https://github.com/Practicaweb/PracticaWeb/wiki/Instalaci%C3%B3n-de-Wordpress)

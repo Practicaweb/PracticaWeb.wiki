@@ -9,3 +9,4 @@ Páginas:
 * [Formulario de registro](https://github.com/Practicaweb/PracticaWeb/wiki/Formulario-de-registro)
 * [Instalación de Wordpress](https://github.com/Practicaweb/PracticaWeb/wiki/Instalaci%C3%B3n-de-Wordpress)
 * [Instalación y configuración del foro](https://github.com/Practicaweb/PracticaWeb/wiki/Instalaci%C3%B3n-y-configuraci%C3%B3n-del-foro)
+* [Elección y modificación de plantillas](https://github.com/Practicaweb/PracticaWeb/wiki/Elecci%C3%B3n-y-modificaci%C3%B3n-de-plantillas)

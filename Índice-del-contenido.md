@@ -12,15 +12,15 @@ Indice del contenido
 
 
 
-*Tipos de criptosistemas
+* Tipos de criptosistemas
 
  -Criptosistemas simétricos o de clave privada
 
  -Criptosistemas asimetricos o de clave pública
 
-*HASH
+* HASH
 
-*Enlace a videos.
+* Enlace a videos.
 
 Páginas utilidazas:
 

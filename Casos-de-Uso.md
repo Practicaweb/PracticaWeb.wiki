@@ -5,20 +5,20 @@ Cada caso de uso se centra en describir cómo alcanzar una única meta o tarea. 
 
 Ejemplos de casos de uso:
 
-# Identificador 
+###  Identificador 
  CU-2
-# Nombre
+### Nombre
  Usuario que no se registra en la web
-# Descripción 
+### Descripción 
  El usuario puede acceder a todo el contenido de la web
  sin poder interactuar con el foro
-# Actores 
+### Actores 
  Usuario no registrado
-# Precondiciones     --
-# Disparadores       --
-# Escenario principal 
+### Precondiciones     --
+### Disparadores       --
+### Escenario principal 
  El usuario accede a la web y consulta información
-# Flujos alternativos 
+### Flujos alternativos 
  -Si el usuario completa el formulario, podrá participar en el foro.
  -Si el usuario intenta interactuar en el foro sin haberse logeado, se le
   redirigirá a ventana de inicio de sesión/registro.
